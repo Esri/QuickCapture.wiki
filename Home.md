@@ -2,7 +2,7 @@
  
 You need is a feature layer in your portal (Online or Enterprise) with at least one point layer in it. This is the layer  on which the QuickCapture app will store your data.
 It is strongly recommended (but not mandatory) you create a hosted feature layer so you can have more flexibility configuring symbology.
-For your layer/view to be listed in the QuickCapture gallery after you login, you **must tag it with QuickCapture**
+For your layer/view to be listed in the QuickCapture gallery after you login, you **must tag it with ```QuickCapture```**
 
 Make sure you have a thumbnail configured for the feature service
 
