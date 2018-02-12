@@ -32,9 +32,9 @@ Project configuration properties are specified in the feature service's (or view
 
 * columns=*&lt;numberOfColumns&gt;*
 
-## Template configuration properties
+## Button configuration properties
 
-Template configuration properties are specified in the the template's **description** property
+Button configuration properties are specified in the the template's **description** property. Specified properties will override default values. 
 
 ### Available properties -
 
