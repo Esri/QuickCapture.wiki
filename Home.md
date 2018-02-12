@@ -43,7 +43,9 @@ Template configuration properties are specified in the the template's **descript
 * outlineWidth=&lt;widthInPoints&gt;
 * textColor="*&lt;color&gt;*"
 
-## Template values
+# Template values
+
+The following values can be specified in a template as placeholders which are substituted with actual respective values when a feature is created.
 
 ### Special template values for numeric attribute fields
 
