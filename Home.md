@@ -31,6 +31,7 @@ Project configuration properties are specified in the feature service's (or view
 ### Available properties -
 
 * columns=*&lt;numberOfColumns&gt;*
+* backgroundColor="*&lt;color&gt;*"
 
 ## Button configuration properties
 
@@ -43,7 +44,7 @@ Button configuration properties are specified in the the template's **descriptio
 * outlineWidth=&lt;widthInPoints&gt;
 * textColor="*&lt;color&gt;*"
 
-# Template values
+# Template variables
 
 The following values can be specified in a template as placeholders which are substituted with actual respective values when a feature is created.
 
