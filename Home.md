@@ -31,6 +31,8 @@ Project configuration properties are specified in the feature service's (or view
 ### Available properties -
 
 * columns=*&lt;numberOfColumns&gt;*
+* columnSpacing=*&lt;numberOfLogicalPixels&gt;*
+* rowSpacing=*&lt;numberOfLogicalPixels&gt;*
 * backgroundColor="*&lt;color&gt;*"
 
 ## Button configuration properties
