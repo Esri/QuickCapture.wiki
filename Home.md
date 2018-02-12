@@ -26,7 +26,7 @@ e.g.
 
 Project configuration properties are specified in the feature service's (or view's) **Credits (Attribution)** property on the item information page.
 
-* Color values are specified as a color name or rgb value enclused in double quotes (")
+* Color values are specified as a color name or #RRGGBB value enclosed in double quotes (")
 
 ### Available properties -
 
@@ -37,7 +37,7 @@ Project configuration properties are specified in the feature service's (or view
 
 ## Button configuration properties
 
-Button configuration properties are specified in the the template's **description** property. Specified properties will override default values. 
+Button configuration properties are specified in each corresponding template's **description** property. Specified properties will override default values derived from the corresponding template symbol. 
 
 ### Available properties -
 
