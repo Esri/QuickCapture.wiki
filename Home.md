@@ -19,7 +19,7 @@ Optional configuration parameters are specified as comma separated **name=value*
 
 e.g. 
 ```
-// option1="green", option2=true, "option3=123
+// option1="green", option2=true, option3=123
 ```
 
 ## Project configuration properties
