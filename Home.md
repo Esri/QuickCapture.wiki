@@ -12,3 +12,33 @@ The app will automatically configure itself  based on the feature service or vie
 * If templates are grouped as types, then a group separator is automatically added for each feature type with more than one feature template.
 * Styling for buttons comes from the symbol associated with the feature template. You may use standard symbols or upload custom images
 * Button coloring is controlled by the colors for the symbol (e.g fill color, outline etc).
+
+# Configuration parameters
+
+Optional configuration parameters are specified as comma separated **name=value** following a pair of slashes (**//**).
+
+e.g. 
+```
+// option1="green", option2=true, "option3=123
+```
+
+## Project configuration properties
+
+Project configuration properties are specified in the feature service's (or view's) **Credits (Attribution)** property on the item information page.
+
+* Color values are specified as a color name or rgb value enclused in double quotes (")
+
+### Available properties -
+
+* columns=*&lt;numberOfColumns&gt;*
+
+## Template configuration properties
+
+Template configuration properties are specified in the the template's **description** property
+
+### Available properties -
+
+* color="*&lt;color&gt;*"
+* outlineColor="*&lt;color&gt;*"
+* outlineWidth=&ltwidthInPoints&gt;
+* textColor="*&lt;color&gt;*"
