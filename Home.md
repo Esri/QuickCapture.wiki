@@ -107,4 +107,5 @@ The following values can be specified in a template as placeholders which are su
 # Downloading the app
 
 -App is available on iOS via TestFlight. Also available for testing on Android, Mac and Windows devices.
+
 -email QuickCapture@esri.com to be granted access to the app
