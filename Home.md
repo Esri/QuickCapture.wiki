@@ -10,7 +10,7 @@ Tip: Make sure you have a thumbnail configured for the feature service to make i
 
 The app will automatically configure itself  based on the feature service or view:
 * If there is more than one layer, a layer group separate will appear on the data capture page
-* Buttons are created for each feature template in the layer.
+* Buttons are created for each feature template in the layer and they will be shown in the same order in which templates where organized.
 * If templates are grouped as types, then a group separator is automatically added for each feature type with more than one feature template.
 * Styling for buttons comes from the symbol associated with the feature template. You may use standard symbols or upload custom images
 * Button coloring is controlled by the colors for the symbol (e.g fill color, outline etc).
