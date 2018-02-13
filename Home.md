@@ -15,6 +15,7 @@ The app will automatically configure itself  based on the feature service or vie
 * Styling for buttons comes from the symbol associated with the feature template. You may use standard symbols or upload custom images
 * Button coloring is controlled by the colors for the symbol (e.g fill color, outline etc).
 
+![](https://esri.box.com/shared/static/r2rqvb77hpgg74x2bchf91f3s6z2p13d.png)
 
 
 # Configuration parameters
