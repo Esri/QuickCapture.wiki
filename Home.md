@@ -25,7 +25,7 @@ The app will automatically configure itself  based on the feature service or vie
 
 # Configuration parameters
 
-Optional configuration parameters are specified as comma separated **name=value** following a pair of slashes (**//**).
+Optional configuration parameters are specified as comma separated **name=value** pairs following a pair of slashes (**//**).
 
 e.g. 
 ```
