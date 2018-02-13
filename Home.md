@@ -39,7 +39,7 @@ e.g.
 
 Project configuration properties are specified in the feature service's (or view's) **Credits (Attribution)** property on the item information page.
 
-* Color values are specified as a color name or #RRGGBB value enclosed in double quotes (")
+* Color values are specified as a [color name](https://www.w3schools.com/colors/colors_names.asp) or [#RRGGBB](https://en.wikipedia.org/wiki/Web_colors) value enclosed in double quotes (")
 
 ### Button Gallery Available properties -
 
