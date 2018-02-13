@@ -80,6 +80,7 @@ The following values can be specified in a template as placeholders which are su
 
 # Using the mobile app
 
+-The mobile app requires you to login. You can use the settings wheel button in the top-right corner of the OAuth dialog to define a connection to ArcGIS Enterprise. By default, the login dialog is hooked to Online
 -After you login, the project gallery will display feature layers tagged as 'QuickCapture' that have been shared with your account.
 -It is assumed the logged-in user has read-write privileges on those feature layers
 
