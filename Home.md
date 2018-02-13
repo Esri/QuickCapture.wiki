@@ -33,7 +33,7 @@ Project configuration properties are specified in the feature service's (or view
 
 * Color values are specified as a color name or #RRGGBB value enclosed in double quotes (")
 
-### Available properties -
+### Button Gallery Available properties -
 
 * columns=*&lt;numberOfColumns&gt;*
 * columnSpacing=*&lt;numberOfLogicalPixels&gt;*
