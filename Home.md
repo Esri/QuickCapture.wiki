@@ -58,25 +58,25 @@ Button configuration properties are specified in each corresponding template's *
 
 # Template variables
 
-The following values can be specified in a template as placeholders which are substituted with actual respective values when a feature is created.
+The following values can be specified in a template as placeholders which are substituted with actual respective values (if available, otherwise null) when a feature is created.
 
 ### Special template values for numeric attribute fields
 
-* -99990010   - latitude
-* -99990020   - longitude
-* -99990030   - altitude
-* -99990040   - horizontalAccuracy
-* -99990050   - verticalAccuracy
-* -99990060   - speed - M/S
-* -99990061   - speed - KPH
-* -99990062   - speed - MPH
-* -99990063   - speed - KTS
+* -99990010   - latitude (Decimal degrees)
+* -99990020   - longitude (Decimal degrees)
+* -99990030   - altitude (Meters)
+* -99990040   - horizontalAccuracy (Meters)
+* -99990050   - verticalAccuracy (Meters)
+* -99990060   - speed - M/S (Meters per second)
+* -99990061   - speed - KPH (Kilometers per hour)
+* -99990062   - speed - MPH (Miles per hour)
+* -99990063   - speed - KTS (Knots)
 * -99990070   - verticalSpeed - M/S
 * -99990071   - verticalSpeed - KPH
 * -99990072   - verticalSpeed - MPH
 * -99990073   - verticalSpeed - KTS
-* -99990080   - direction
-* -99990090   - magneticVariation
+* -99990080   - direction (Degrees)
+* -99990090   - magneticVariation (Degrees)
 
 ### Special template values for string attribute fields
 
