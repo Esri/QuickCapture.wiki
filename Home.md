@@ -15,6 +15,8 @@ The app will automatically configure itself  based on the feature service or vie
 * Styling for buttons comes from the symbol associated with the feature template. You may use standard symbols or upload custom images
 * Button coloring is controlled by the colors for the symbol (e.g fill color, outline etc).
 
+
+
 # Configuration parameters
 
 Optional configuration parameters are specified as comma separated **name=value** following a pair of slashes (**//**).
