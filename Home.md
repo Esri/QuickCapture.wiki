@@ -40,7 +40,7 @@ Project configuration properties are specified in the feature service's (or view
 
 ### Button Gallery Available properties -
 
-* columns=*&lt;numberOfColumns&gt;*
+* columns=*&lt;numberOfColumns&gt;* (Default is 2)
 * columnSpacing=*&lt;numberOfLogicalPixels&gt;*
 * rowSpacing=*&lt;numberOfLogicalPixels&gt;*
 * backgroundColor="*&lt;color&gt;*"
