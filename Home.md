@@ -23,8 +23,8 @@ The app will automatically configure itself  based on the feature service or vie
     * **Text only** - This style is used when a simple marker ([esriSMS](https://developers.arcgis.com/web-map-specification/objects/esriSMS_symbol/)) is selected as the symbol. 
         * The fill color, outline width and outline color are used to style the button.
         * The button's border style is based on the basic symbol type -
-            * Circle (esriSMSCircle) - Rounded sided buttons
-            * Square (esriSMSSquare) - Square cornered buttons
+            * Circle (**esriSMSCircle**) - Rounded sided buttons
+            * Square (**esriSMSSquare**) - Square cornered buttons
             * Any other - Slightly rounded corners
     * **Image and text** - This style is used if a picture marker ([esriPMS](https://developers.arcgis.com/web-map-specification/objects/esriPMS_symbol/)) is used for the symbol. Picture markers symbols do not have have fill or outline properties. To colourize the button background or outline, use the button configuration properties listed below.
 
