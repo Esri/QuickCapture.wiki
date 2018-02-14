@@ -17,6 +17,11 @@ The app will automatically configure itself  based on the feature service or vie
 * If there is more than one layer, a separate layer group will appear on the data capture page
 * Buttons are created for each feature template in the layer and they will be shown in the same order in which templates where organized.
 * If templates are grouped as types, then a group separator is automatically added for each feature type with more than one feature template.
+
+![](https://esri.box.com/shared/static/r2rqvb77hpgg74x2bchf91f3s6z2p13d.png)
+
+# Button Styling
+
 * Styling for buttons comes from the [symbol](https://developers.arcgis.com/web-map-specification/objects/symbol/) associated with the feature template. You may use standard symbols or upload custom images
 * Button coloring is controlled by the colors for the [symbol](https://developers.arcgis.com/web-map-specification/objects/symbol/) (e.g fill color, outline etc).
 * There are two buttons styles -
@@ -27,8 +32,6 @@ The app will automatically configure itself  based on the feature service or vie
             * Square (**esriSMSSquare**) - Square cornered buttons
             * Any other - Slightly rounded corners
     * **Image and text** - This style is used if a picture marker ([esriPMS](https://developers.arcgis.com/web-map-specification/objects/esriPMS_symbol/)) is used for the symbol *type*. Picture markers symbols do not have have fill or outline properties. To colourize the button background or outline, use the button configuration properties listed below.
-
-![](https://esri.box.com/shared/static/r2rqvb77hpgg74x2bchf91f3s6z2p13d.png)
 
 
 # Configuration parameters
