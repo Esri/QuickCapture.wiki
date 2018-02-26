@@ -5,7 +5,7 @@ This mobile app is designed to help rapid data capture. It allows you to capture
 
 # Getting Started
  
-Start with a feature layer in your portal (Online or Enterprise) with at least one point layer in it. This is the layer  on which the QuickCapture app will store your data.
+Start with a feature layer in your portal (Online or Enterprise) with at least one point, polyline or polygon layer in it. This is the layer on which the QuickCapture app will store your data. Multiple layers are also supported, they may be of the same or different geometry types.
 
 It is strongly recommended (but not mandatory) you create a hosted feature layer view so you can have more flexibility configuring symbology.  Configure editing templates:  Each editing template will be shown in QuickCapture as a new button.
 
@@ -27,11 +27,11 @@ The app will automatically configure itself  based on the feature service or vie
 * There are two buttons styles -
     * **Text only** - This style is used when a simple marker([esriSMS](https://developers.arcgis.com/web-map-specification/objects/esriSMS_symbol/)) is selected as the symbol *type*. 
         * The fill color, outline width and outline color are used to style the button.
-        * The button's shape is based on the simple symbol's *style* -
+        * The button's shape is based on the simple symbol's *style* (Point layers only) -
             * Circle (**esriSMSCircle**) - Rounded sided buttons
             * Square (**esriSMSSquare**) - Square cornered buttons
             * Any other - Slightly rounded corners
-    * **Image and text** - This style is used if a picture marker ([esriPMS](https://developers.arcgis.com/web-map-specification/objects/esriPMS_symbol/)) is used for the symbol *type*. Picture markers symbols do not have have fill or outline properties. To colourize the button background or outline, use the button configuration properties listed below.
+    * **Image and text** - This style is used if a picture marker ([esriPMS](https://developers.arcgis.com/web-map-specification/objects/esriPMS_symbol/)) is used for the symbol *type* (Point layers only). Picture markers symbols do not have have fill or outline properties. To colourize the button background or outline, use the button configuration properties listed below.
 
 
 # Configuration parameters
@@ -66,6 +66,13 @@ Button configuration properties are specified in each corresponding template's *
 * outlineColor="*&lt;color&gt;*"
 * outlineWidth=&lt;widthInPoints&gt;
 * textColor="*&lt;color&gt;*"
+
+Polyline and polygon specific properties -
+
+* exclusive=*&lt;boolean&gt;*  (Default is **true**)
+* distance=*&lt;meters&gt;*  (Default is 0m) - The minimum movement distance in meters from the last vertex captured 
+* interval=*&lt;seconds&gt;*  (Default is 0s) - The minimum time interval in seconds from the last vertex captured
+
 
 # Template variables
 
