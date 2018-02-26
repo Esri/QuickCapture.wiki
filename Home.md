@@ -25,7 +25,7 @@ The app will automatically configure itself  based on the feature service or vie
 * Line and polygon captures differs slightly from points, where points are captured when a respective point feature button is pressed, line and polygon capture is togged on/off.
 * Points may be captured at any time, even if there is line or polygon capture in progress.
 * When a line or polygon capture is in progress, the respective button flashes to indicate it is active. 
-* The red circle inside a line or polygon capture button flashes each time a point is captured for the respective feature.
+* The red circle inside a line or polygon capture button blinks each time a point is captured for the respective feature.
 * Multiple line and polygons may be captured simultaneously.
 * The default behaviour is for line or polygon buttons within a group to operate mutually exclusively. That is when a new feature is started, the previous feature is automatically completed.
 * Mutual exclusivity within a group may be turned of on a per button basis using the **exclusive** property described below.
