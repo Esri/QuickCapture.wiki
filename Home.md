@@ -65,6 +65,7 @@ Project configuration properties are specified in the feature service's (or view
 * columnSpacing=*&lt;numberOfLogicalPixels&gt;*
 * rowSpacing=*&lt;numberOfLogicalPixels&gt;*
 * backgroundColor="*&lt;color&gt;*"
+* showMap=true*
 
 ## Button configuration properties
 
