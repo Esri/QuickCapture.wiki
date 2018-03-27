@@ -110,7 +110,12 @@ The following values can be specified in a template as placeholders which are su
 ### Special template values for string attribute fields
 
 * ${username} - Currently signed in username
+* ${tag} - Currently tag value
 
+### Special template values for date attribute fields
+
+* 1-January-1969 - Start date & time of line/polygon capture
+* 31-December-1969 - End date &time of line/polygon capture
 
 # Using the mobile app
 
