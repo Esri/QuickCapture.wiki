@@ -80,9 +80,11 @@ Button configuration properties are specified in each corresponding template's *
 
 Polyline and polygon specific properties -
 
+* group="*&lt;group name&gt;*"   (Default group is determined by template type grouping)
 * exclusive=*&lt;boolean&gt;*  (Default is **true**)
 * distance=*&lt;meters&gt;*  (Default is 0m) - The minimum movement distance in meters from the last vertex captured 
 * interval=*&lt;seconds&gt;*  (Default is 0s) - The minimum time interval in seconds from the last vertex captured
+
 
 
 # Template variables
