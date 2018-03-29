@@ -119,7 +119,7 @@ The following values can be specified in a template as placeholders which are su
 * 1-January-1969 - Start date & time of line/polygon capture
 * 31-December-1969 - End date &time of line/polygon capture
 
-(Note that if you use these tags in a point layer to to update a text field the variable will not be substituted).
+(Note that if you use these tags in a point layer or to update a text field, the variable will not be substituted and the template string will be printed instead).
 
 # Using the mobile app
 
