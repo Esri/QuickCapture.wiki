@@ -116,9 +116,9 @@ The following values can be specified in a template as placeholders which are su
 
 ### Special template values for date attribute fields
 
-* 16-July-1969 - Start date & time of line/polygon capture ([Apollo 11 takeoff](https://en.wikipedia.org/wiki/Apollo_11))
+* 16-July-1969 - Start date & time of line/polygon capture ([Apollo 11 Launch](https://en.wikipedia.org/wiki/Apollo_11))
 * 20-July-1969 - Current position timestamp ([Apollo 11 Moon Landing](https://en.wikipedia.org/wiki/Moon_landing))
-* 24-July-1969 - End date &time of line/polygon capture ([Apollo 11 return to Earth](https://en.wikipedia.org/wiki/Apollo_11))
+* 24-July-1969 - End date &time of line/polygon capture ([Apollo 11 Landing](https://en.wikipedia.org/wiki/Apollo_11))
 
 Ensure that you enter the date using the format of the date picker in the map viewer. e.g. 16/7/1969 or 7/16/1969, depednign on your locale.
 
