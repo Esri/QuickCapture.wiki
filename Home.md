@@ -116,12 +116,13 @@ The following values can be specified in a template as placeholders which are su
 
 ### Special template values for date attribute fields
 
-* 1-January-1969 - Start date & time of line/polygon capture
-* 31-December-1969 - End date &time of line/polygon capture
+* 16-July-1969 - Start date & time of line/polygon capture (Apollo 11 takeoff)
+* 20-July-1969 - Current position timestamp (Apollo 11 moon landing)
+* 24-July-1969 - End date &time of line/polygon capture (Apollo 11 return to Earth)
 
-Ensure that you enter the date using the format of the date picker in the map viewer. e.g. 31/12/1969 or 12/31/1969.
+Ensure that you enter the date using the format of the date picker in the map viewer. e.g. 16/7/1969 or 7/16/1969, depednign on your locale.
 
-If you use these tags in a point layer or to update a text field, the variable will not be substituted and the template string will be printed instead.
+If you use these tags in a non-date field, the variable will not be substituted and the template string will be printed instead.
  
 
 # Using the mobile app
