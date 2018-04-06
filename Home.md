@@ -91,7 +91,7 @@ Polyline and polygon specific properties -
 
 The following values can be specified in a template as placeholders which are substituted with actual respective values (if available, otherwise null) when a feature is created.
 
-### Special template values for numeric attribute fields
+### Special template values for numeric attribute fields - Point Features Only
 
 * -99990010   - latitude (Decimal degrees)
 * -99990020   - longitude (Decimal degrees)
