@@ -120,7 +120,7 @@ The following values can be specified in a template as placeholders which are su
 * 20-July-1969 - Current position timestamp ([Apollo 11 Moon Landing](https://en.wikipedia.org/wiki/Moon_landing))
 * 24-July-1969 - End date &time of line/polygon capture ([Apollo 11 Landing](https://en.wikipedia.org/wiki/Apollo_11))
 
-Ensure that you enter the date using the format of the date picker in the map viewer. e.g. 16/7/1969 or 7/16/1969, depednign on your locale.
+Ensure that you enter the date using the format of the date picker in the map viewer. e.g. 16/7/1969 or 7/16/1969, depending on your locale.
 
 If you use these tags in a non-date field, the variable will not be substituted and the template string will be printed instead.
  
