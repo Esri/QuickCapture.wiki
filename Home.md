@@ -2,7 +2,6 @@
 
 This mobile app is designed to help rapid data capture. It allows you to capture the location of assets or incidents as described in a predefined list of GIS feature types. You can use this app for example to capture the location of assets along a road while travelling in the passenger seat. 
 
-
 # Getting Started
  
 Start with a feature layer in your portal (Online or Enterprise) with at least one point, polyline or polygon layer in it. This is the layer on which the QuickCapture app will store your data. Multiple layers are also supported, they may be of the same or different geometry types.
