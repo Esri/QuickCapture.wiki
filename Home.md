@@ -10,6 +10,8 @@ It is strongly recommended (but not mandatory) you create a hosted feature layer
 
 For your layer/view to be listed in the QuickCapture gallery after you login, you **must tag it with ```QuickCapture```**
 
+https://esri.box.com/s/g6gfyndnf7cdl3q132guv2f1i2lktg8i
+
 Tip: Make sure you have a thumbnail configured for the feature service to make it look nicely in the gallery.
 
 The app will automatically configure itself  based on the feature service or view:
@@ -51,6 +53,8 @@ e.g.
 ```
 // option1="green", option2=true, option3=123
 ```
+
+https://esri.box.com/s/zuex50w4tgschltzjiijqbojp7pj13x1
 
 ## Project configuration properties
 
