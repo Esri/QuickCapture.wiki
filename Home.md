@@ -43,7 +43,7 @@ The app will automatically configure itself  based on the feature service or vie
 ![image](https://user-images.githubusercontent.com/24929507/38716956-0d1649ac-3f27-11e8-92d8-7d4db0b3fe67.png)
 
             * Circle (**esriSMSCircle**) - Rounded sided buttons
-![image]("https://user-images.githubusercontent.com/24929507/38716857-5465c572-3f26-11e8-988a-1ebd69449c33.png" | width=100)
+![image](https://user-images.githubusercontent.com/24929507/38716857-5465c572-3f26-11e8-988a-1ebd69449c33.png)
 
             * Square (**esriSMSSquare**) - Square cornered buttons
 ![image](https://user-images.githubusercontent.com/24929507/38716879-7832a7e0-3f26-11e8-8068-8e83e44b4555.png)
