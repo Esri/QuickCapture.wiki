@@ -8,7 +8,7 @@ Start with a feature layer in your portal (Online or Enterprise) with at least o
 
 It is strongly recommended (but not mandatory) you create a hosted feature layer view so you can have more flexibility configuring symbology.  Configure editing templates:  Each editing template will be shown in QuickCapture as a new button.
 
-For your layer/view to be listed in the QuickCapture gallery after you login, you **must tag it with ```QuickCapture```**
+For your layer/view to be listed in the QuickCapture gallery after you login, you **must tag it with ```QuickCapture```** To do this you need to navigate to the AGOL/Portal layer/view item and update the tag accordingly.
 
 ![tag](https://user-images.githubusercontent.com/24929507/38716134-74655c10-3f22-11e8-9abf-6eb09251fc4a.png)
 
