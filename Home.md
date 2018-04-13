@@ -21,9 +21,9 @@ The app will automatically configure itself  based on the feature service or vie
 
 ![](https://esri.box.com/shared/static/r2rqvb77hpgg74x2bchf91f3s6z2p13d.png)
 
-# Capturing lines and polygons
+# Capturing Features
 
-* Line and polygon captures differs slightly from points, where points are captured when a respective point feature button is pressed, line and polygon capture is togged on/off.
+* Line and polygon capture differs slightly from points, where points are captured when a respective point feature button is pressed, line and polygon capture is togged on/off.
 * Points may be captured at any time, even if there is line or polygon capture in progress.
 * When a line or polygon capture is in progress, the respective button flashes to indicate it is active. 
 * The red circle inside a line or polygon capture button blinks each time a point is captured for the respective feature.
@@ -40,8 +40,15 @@ The app will automatically configure itself  based on the feature service or vie
         * The fill color, outline width and outline color are used to style the button.
         * The button's shape is based on the simple symbol's *style* (Point layers only) -
             * Circle (**esriSMSCircle**) - Rounded sided buttons
+![image](https://user-images.githubusercontent.com/24929507/38716488-641ed122-3f24-11e8-9701-0b7e98424538.png)
+
+
             * Square (**esriSMSSquare**) - Square cornered buttons
+![image](https://user-images.githubusercontent.com/24929507/38716566-aa0fae7c-3f24-11e8-9c48-789f596b276d.png)
+
             * Any other - Slightly rounded corners
+![image](https://user-images.githubusercontent.com/24929507/38716624-32fd37fe-3f25-11e8-9181-6cad8a255af2.png)
+
     * **Image and text** - This style is used if a picture marker ([esriPMS](https://developers.arcgis.com/web-map-specification/objects/esriPMS_symbol/)) is used for the symbol *type* (Point layers only). Picture markers symbols do not have have fill or outline properties. To colourize the button background or outline, use the button configuration properties listed below.
 
 
