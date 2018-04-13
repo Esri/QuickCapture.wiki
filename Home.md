@@ -10,7 +10,7 @@ It is strongly recommended (but not mandatory) you create a hosted feature layer
 
 For your layer/view to be listed in the QuickCapture gallery after you login, you **must tag it with ```QuickCapture```**
 
-![](https://esri.box.com/s/g6gfyndnf7cdl3q132guv2f1i2lktg8i)
+![tag](https://user-images.githubusercontent.com/24929507/38716134-74655c10-3f22-11e8-9abf-6eb09251fc4a.png)
 
 Tip: Make sure you have a thumbnail configured for the feature service to make it look nicely in the gallery.
 
