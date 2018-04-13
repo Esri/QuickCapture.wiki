@@ -54,12 +54,10 @@ e.g.
 // option1="green", option2=true, option3=123
 ```
 
-![credits](https://user-images.githubusercontent.com/24929507/38716041-fed11e58-3f21-11e8-8e61-02a4237ae520.png)
-
-
 ## Project configuration properties
 
-Project configuration properties are specified in the feature service's (or view's) **Credits (Attribution)** property on the item information page.
+Project configuration properties are specified in the feature service's (or view's) **Credits (Attribution)** property on the item information page:
+![credits](https://user-images.githubusercontent.com/24929507/38716041-fed11e58-3f21-11e8-8e61-02a4237ae520.png)
 
 * Color values are specified as a [color name](https://www.w3schools.com/colors/colors_names.asp) or [#RRGGBB](https://en.wikipedia.org/wiki/Web_colors) value enclosed in double quotes (")
 
