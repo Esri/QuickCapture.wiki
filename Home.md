@@ -54,7 +54,8 @@ e.g.
 // option1="green", option2=true, option3=123
 ```
 
-![](https://esri.box.com/s/zuex50w4tgschltzjiijqbojp7pj13x1)
+![credits](https://user-images.githubusercontent.com/24929507/38716041-fed11e58-3f21-11e8-8e61-02a4237ae520.png)
+
 
 ## Project configuration properties
 
