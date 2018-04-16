@@ -12,7 +12,7 @@ Start with a feature layer in your portal (Online or Enterprise) with at least o
 
 It is strongly recommended (but not mandatory) you create a hosted feature layer view so you can have more flexibility configuring symbology.  Configure editing templates:  Each editing template will be shown in QuickCapture as a new button.
 
-For your layer/view to be listed in the QuickCapture gallery after you login, you **must tag it with ```QuickCapture```** To do this you need to navigate to the AGOL/Portal layer/view item and update the tag accordingly.
+For your layer/view to be listed in the QuickCapture gallery after you login, you **must tag it with ```QuickCapture.```** To do this you need to navigate to the AGOL/Portal layer/view item and update the tag accordingly.
 
 ![tag](https://user-images.githubusercontent.com/24929507/38716134-74655c10-3f22-11e8-9abf-6eb09251fc4a.png)
 
@@ -22,18 +22,20 @@ Once the service item is tagged with QuickCapture you can sign into the app and 
 
 <img src="https://user-images.githubusercontent.com/24929507/38787322-a5407270-4170-11e8-96ac-54ccf684a452.png" height="500px" />
 
-After tapping on the project to download it to the device - the project will open automatically create groups and buttons based on the templates within feature service or view. A button is created created for each feature template in the layer. Please note the following:
+After tapping on the project to download it to the device - the project will open up and automatically create groups and buttons based on the templates configured within feature service or view. A button is created created for each feature template in the layer and the following will occur:
 
 1. If templates are grouped as types, then a group separator is automatically added for each feature type with more than one feature template.
 2. Templates will be shown in the same order in which templates are organized in the sertvice.
 3. If there is more than one layer, a separate layer group will appear on the data capture page.
 
 ![](https://esri.box.com/shared/static/r2rqvb77hpgg74x2bchf91f3s6z2p13d.png)
-Examples of 1,2,3 in order.
+_Examples of 1,2,3 in order._
+
+Note that the default button behaviours and appearances can be customised using parameters and variables. Please see the appropriate sections below.
 
 ## Capturing Features
 
-Tapping on button results in different behaviour depending on whether the feature service layer is a point, line or polygon. Please note the following:
+Tapping on a button will result in different behaviour depending on whether the source layer is a point, line or polygon. Please note the following:
 
 * Line and polygon capture differs slightly from points, where points are captured when a respective point feature button is pressed, line and polygon capture is togged on/off.
 * Points may be captured at any time, even if there is line or polygon capture in progress.
@@ -41,11 +43,20 @@ Tapping on button results in different behaviour depending on whether the featur
 * The red circle inside a line or polygon capture button blinks each time a point is captured for the respective feature.
 * Multiple line and polygons may be captured simultaneously.
 * The default behaviour is for line or polygon buttons within a group to operate mutually exclusively. That is when a new feature is started, the previous feature is automatically completed.
-* Mutual exclusivity within a group may be turned of on a per button basis using the **exclusive** and groups can be defined using **group** property. Both properties are described below.
+* Mutual exclusivity within a group may be turned of on a per button basis using the **exclusive** and groups can be defined using **group** property. Both properties are described in the **Configuration parameters** section below.
 
 ***
 
-# Button Styling
+# Project Configuration
+
+The appearance and behaviour of QuickCapture buttons are determined by the configuration of a service's one or more feature templates. You can either create new feature templates (with defined symbology and default attributes) or modify existing. In order to create or modify a feature template you should use the Map Viewer application. To learn more about feature templates and how to update them, please see the following: ([About feature templates and how to update them](https://doc.arcgis.com/en/arcgis-online/manage-data/manage-feature-templates.htm)). 
+
+For more advanced configuration it is also possible to add utilise specific QuickCapture parameters and variables. These can be used to control things like button grouping, mutual exclusivity and positional/senor values coming from the device.
+
+## Button Styling
+Button colors and shape are inherited from the symbology defined in the feature template. In order update a templates symbology, the template can be modified using the**Map Viewer** application and saved.
+
+When re-styling buttons you need to be aware of the following:
 * Styling for buttons comes from the [symbol](https://developers.arcgis.com/web-map-specification/objects/symbol/) associated with the feature template. You may use standard symbols or upload custom images
 * Button coloring is controlled by the colors for the [symbol](https://developers.arcgis.com/web-map-specification/objects/symbol/) (e.g fill color, outline etc).
 * There are two buttons styles -
@@ -57,14 +68,14 @@ Tapping on button results in different behaviour depending on whether the featur
             * Square (**esriSMSSquare**) - Square cornered buttons <img src="https://user-images.githubusercontent.com/24929507/38716879-7832a7e0-3f26-11e8-8068-8e83e44b4555.png" height="50px" />
             * Any other - Slightly rounded corners <img src="https://user-images.githubusercontent.com/24929507/38786119-40415684-4169-11e8-938d-dadc4cf6bc33.png" height="50px" />
 
-
-
     * **Image and text** - This style is used if a picture marker ([esriPMS](https://developers.arcgis.com/web-map-specification/objects/esriPMS_symbol/)) is used for the symbol *type* (Point layers only). <img src="https://user-images.githubusercontent.com/24929507/38717181-8623819c-3f28-11e8-9f14-fae6efc7f772.png" height="80px" />
 Picture markers symbols do not have have fill or outline properties. To colourize the button background or outline, use the button configuration properties listed below. 
 
 ***
 
-# Configuration parameters
+## Configuration parameters
+
+Beyond styling the individual buttons
 
 Optional configuration parameters are specified as comma separated **name=value** pairs following a pair of slashes (**//**).
 
@@ -107,7 +118,7 @@ Button configuration properties are specified in each corresponding template's *
 
 ***
 
-# Template variables
+## Template variables
 
 If you want to be able to automatically populate attribute with values from the device (e.g speed or time), the following values can be specified in a template as placeholders which are substituted with actual respective values. To use this function a special template value must be entered into the template value of the attribute you want to update: 
 
