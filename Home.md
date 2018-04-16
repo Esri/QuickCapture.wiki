@@ -54,7 +54,7 @@ The appearance and behaviour of QuickCapture buttons are determined by the confi
 For more advanced configuration it is also possible to utilise specific QuickCapture parameters and variables. These can be used to control things like button grouping, mutual exclusivity and positional/senor values coming from the device.
 
 ## Button Styling
-Button colors and shape are inherited from the symbology defined in the feature template. In order update a templates symbology, the template can be modified using the**Map Viewer**   application and saved.
+Button colors and shape are inherited from the symbology defined in the feature template. In order update a templates symbology, the template can be modified using the **Map Viewer** application and saved.
 
 When re-styling buttons you need to be aware of the following:
 * Styling for buttons comes from the [symbol](https://developers.arcgis.com/web-map-specification/objects/symbol/) associated with the feature template. You may use standard symbols or upload custom images
