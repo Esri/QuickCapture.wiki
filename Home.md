@@ -198,7 +198,7 @@ For date variable ensure that you enter the date using the format of the date pi
 
 *** 
 
-# Other application information
+# Other app info
 ## Managing projects
 
 * Tap on the Info button in the project gallery to upload all features at once, delete locally stored data or delete project from device
