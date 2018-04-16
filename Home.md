@@ -108,32 +108,38 @@ The following for the parameters can be written into the item:
 ## Button configuration properties (Template level)
 
 Button configuration properties can be specified in each feature corresponding template's **description** property. 
+![image](https://user-images.githubusercontent.com/24929507/38791967-0e01ed80-418e-11e8-99f0-433487a2b967.png)
 
 The following properties will override the default styling defined by the actual feature template symbology and apply to point, line and polygon layer types: 
 
 **Property List:**
-* color="*&lt;color&gt;*"
-* outlineColor="*&lt;color&gt;*"
-* outlineWidth=&lt;widthInPoints&gt;
-* textColor="*&lt;color&gt;*"
+* color="*&lt;color&gt;*" (Button color)
+* outlineColor="*&lt;color&gt;*" (Button outline color)
+* outlineWidth=&lt;widthInPoints&gt; (Button outline thickness)
+* textColor="*&lt;color&gt;*" (Button text color)
 
 **Polyline and polygon specific properties:**
-* group="*&lt;group name&gt;*"   (Default group is determined by template type grouping)
-* exclusive=*&lt;boolean&gt;*  (Default is **true**)
-* distance=*&lt;meters&gt;*  (Default is 0m) - The minimum movement distance in meters from the last vertex captured 
-* interval=*&lt;seconds&gt;*  (Default is 0s) - The minimum time interval in seconds from the last vertex captured
+* group="*&lt;group name&gt;*"   (Default group is determined by template type grouping. Adding a common group property to a number templates will create a new group and override the default behaviour.)
+* exclusive=*&lt;boolean&gt;*  (Exclusive=true means that you can't collect multiple template in the same group, at the same time. Default is **true**)
+* distance=*&lt;meters&gt;*  (Default is 0m) (The minimum movement distance in meters from the last vertex captured, before a new feature can be captured) 
+* interval=*&lt;seconds&gt;*  (Default is 0s) (The minimum time interval in seconds from the last vertex, before are new feature can be captured)
+
+**Other properties**
+* // captureImage=true (Adds image capture capability to the button. Default is false)
+
+To enable image capture you must enable attachments on the feature service.
 
 ***
 
 ## Template variables
 
-If you want to be able to automatically populate attribute with values from the device (e.g speed or time), the following values can be specified in a template as placeholders which are substituted with actual respective values. To use this function a special template value must be entered into the template value of the attribute you want to update: 
+If you want to be able to automatically populate attribute with values from the device (e.g speed or time) you can utilise variables in your a templates. These special variables act as placeholders and are substituted with values captured from the device. Variables must be entered into the template value of the attribute you want to update: 
 
 ![image](https://user-images.githubusercontent.com/24929507/38786805-93897778-416d-11e8-8c4e-9444bdd61c77.png)
 
-If the device is unable to provide a value then the attribute will be populated with a null value when a feature is created.
+If the device is unable to provide a value, then the attribute will be populated with a null value when the feature is created.
 
-**Special template values for numeric attribute fields (Point features)**
+**List of numeric template variables (Point features only)**
 * -99990010   - latitude (Decimal degrees)
 * -99990020   - longitude (Decimal degrees)
 * -99990030   - altitude (Meters)
@@ -150,18 +156,22 @@ If the device is unable to provide a value then the attribute will be populated 
 * -99990080   - direction (Degrees)
 * -99990090   - magneticVariation (Degrees)
 
-**Special template values for string attribute fields**
+Ensure that you use the variables above to update numeric fields.
+
+**List of string variables**
 * ${username} - Currently signed in username
 * ${tag} - Currently tag value
+
+Ensure that you use the variables above to update text fields.
 
 **Special template values for date attribute fields**
 * 16-July-1969 - Start date & time of line/polygon capture ([Apollo 11 Launch](https://en.wikipedia.org/wiki/Apollo_11))
 * 20-July-1969 - Current position timestamp ([Apollo 11 Moon Landing](https://en.wikipedia.org/wiki/Moon_landing))
 * 24-July-1969 - End date &time of line/polygon capture ([Apollo 11 Landing](https://en.wikipedia.org/wiki/Apollo_11))
 
-For date variable ensure that you enter the date using the format of the date picker in the map viewer. e.g. 16/7/1969 or 7/16/1969, depending on your locale.
+Ensure that you use the variables above to update date fields.
 
-If you use these tags in a non-date field, the variable will not be substituted and the template string will be printed instead.
+For date variable ensure that you enter the date using the format of the date picker in the map viewer. e.g. 16/7/1969 or 7/16/1969, depending on your locale.
 
 *** 
 
