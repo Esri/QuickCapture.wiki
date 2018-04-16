@@ -88,11 +88,14 @@ When re-styling buttons you need to be aware of the following:
 
         * The fill color, outline width and outline color are used to style the button.
         * The button's shape is based on the simple symbol's *style* (Point layers only) -
-            * Circle (**esriSMSCircle**) - Rounded sided buttons <img src="https://user-images.githubusercontent.com/24929507/38716857-5465c572-3f26-11e8-988a-1ebd69449c33.png" height="50px" />
-            * Square (**esriSMSSquare**) - Square cornered buttons <img src="https://user-images.githubusercontent.com/24929507/38716879-7832a7e0-3f26-11e8-8068-8e83e44b4555.png" height="50px" />
-            * Any other - Slightly rounded corners <img src="https://user-images.githubusercontent.com/24929507/38786119-40415684-4169-11e8-938d-dadc4cf6bc33.png" height="50px" />
-
+            * Circle (**esriSMSCircle**) - Rounded sided buttons 
+            * Square (**esriSMSSquare**) - Square cornered buttons 
+            * Any other - Slightly rounded corners 
     * **Image and text** - This style is used if a picture marker ([esriPMS](https://developers.arcgis.com/web-map-specification/objects/esriPMS_symbol/)) is used for the symbol *type* (Point layers only). Picture markers symbols do not have have fill or outline properties. To colourize the button background or outline, use the button configuration properties listed below. 
+
+
+<img src="https://user-images.githubusercontent.com/24929507/38716857-5465c572-3f26-11e8-988a-1ebd69449c33.png" height="50px" />
+<img src="https://user-images.githubusercontent.com/24929507/38716879-7832a7e0-3f26-11e8-8068-8e83e44b4555.png" height="50px" /><img src="https://user-images.githubusercontent.com/24929507/38786119-40415684-4169-11e8-938d-dadc4cf6bc33.png" height="50px" />
 
 <img src="https://user-images.githubusercontent.com/24929507/38717181-8623819c-3f28-11e8-9f14-fae6efc7f772.png" height="80px" />
 
