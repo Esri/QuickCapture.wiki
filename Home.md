@@ -22,7 +22,7 @@ Once the service item is tagged with QuickCapture you can sign into the app and 
 
 <img src="https://user-images.githubusercontent.com/24929507/38787322-a5407270-4170-11e8-96ac-54ccf684a452.png" height="500px" />
 
-After tapping on the project to download it to the device - the project will open up and automatically create groups and buttons based on the templates configured within feature service or view. A button is created created for each feature template in the layer and the following will occur:
+After tapping on the project to download it to the device - the project will open up and automatically create groups and buttons based on the templates configured within the feature service or view. A button is created for each feature template in the layer and the following will occur:
 
 1. If templates are grouped as types, then a group separator is automatically added for each feature type with more than one feature template.
 2. Templates will be shown in the same order in which templates are organized in the sertvice.
