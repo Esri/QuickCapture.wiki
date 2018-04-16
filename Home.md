@@ -195,9 +195,7 @@ For date variable ensure that you enter the date using the format of the date pi
 * Tap on the Info button in the project gallery to upload all features at once, delete locally stored data or delete project from device
 * Pull down the list to refresh projects from the server.
 
-***
-
-# Downloading the app
+## Downloading the app
 
 * App is available on iOS via TestFlight. Also available for testing on Android, Mac and Windows devices.
 
