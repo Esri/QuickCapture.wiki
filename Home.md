@@ -47,7 +47,10 @@ Note that the default button behaviours and appearances can be customised using 
 
 * Tap on a button to add a point with the feature template associated with your button
 * New points are kept locally in the device.  The number of points captured is represented in the top-right corner.
-* Tap on the upload button (top-right corner) to upload to your service (only available if connected) ![](https://github.com/ArcGIS/QuickCapture/blob/master/Pages/images/upload-data.png)
+* Tap on the upload button (top-right corner) to upload to your service (only available if connected) 
+
+![](https://github.com/ArcGIS/QuickCapture/blob/master/Pages/images/upload-data.png)
+
 * Tap and hold over the coordinates at the bottom to open a small map centered at your location (works only while online)
 * The Delete Last Point... deletes the last point captured
 * The mobile app beeps when you add or delete a point
