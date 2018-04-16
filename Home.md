@@ -33,7 +33,24 @@ _Examples of 1,2,3 in order._
 
 Note that the default button behaviours and appearances can be customised using parameters and variables. Please see the appropriate sections below.
 
-## Capturing Features
+## Downloading and accessing the app
+
+* App is available on iOS via TestFlight. Also available for testing on Android, Mac and Windows devices.
+
+* email QuickCapture@esri.com to be granted access to the app
+
+* The mobile app requires you to login. You can use the settings wheel button in the top-right corner of the OAuth dialog to define a connection to ArcGIS Enterprise. By default, the login dialog is hooked to Online
+* After you login, the project gallery will display feature layers tagged as ```QuickCapture``` that have been shared with your account.
+* It is assumed the logged-in user has read-write privileges on those feature layers
+
+## Capturing data
+
+* Tap on a button to add a point with the feature template associated with your button
+* New points are kept locally in the device.  The number of points captured is represented in the top-right corner.
+* Tap on the upload button (top-right corner) to upload to your service (only available if connected) ![](https://github.com/ArcGIS/QuickCapture/blob/master/Pages/images/upload-data.png)
+* Tap and hold over the coordinates at the bottom to open a small map centered at your location (works only while online)
+* The Delete Last Point... deletes the last point captured
+* The mobile app beeps when you add or delete a point
 
 Tapping on a button will result in different behaviour depending on whether the source layer is a point, line or polygon. Please note the following:
 
@@ -180,8 +197,3 @@ For date variable ensure that you enter the date using the format of the date pi
 * Tap on the Info button in the project gallery to upload all features at once, delete locally stored data or delete project from device
 * Pull down the list to refresh projects from the server.
 
-## Downloading the app
-
-* App is available on iOS via TestFlight. Also available for testing on Android, Mac and Windows devices.
-
-* email QuickCapture@esri.com to be granted access to the app
