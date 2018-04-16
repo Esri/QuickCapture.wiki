@@ -25,7 +25,7 @@ Once the service item is tagged with QuickCapture you can sign into the app and 
 After tapping on the project to download it to the device - the project will open up and automatically create groups and buttons based on the templates configured within the feature service or view. A button is created for each feature template in the layer and the following will occur:
 
 1. If templates are grouped as types, then a group separator is automatically added for each feature type with more than one feature template.
-2. Templates will be shown in the same order in which templates are organized in the sertvice.
+2. Templates will be shown in the same order in which templates are organized in the service.
 3. If there is more than one layer, a separate layer group will appear on the data capture page.
 
 ![](https://esri.box.com/shared/static/r2rqvb77hpgg74x2bchf91f3s6z2p13d.png)
@@ -106,8 +106,8 @@ The following for the parameters can be written into the item:
 
 
 ## Button configuration properties (Template level)
+Button configuration properties can be specified in each feature template's **description** property. 
 
-Button configuration properties can be specified in each feature corresponding template's **description** property. 
 ![image](https://user-images.githubusercontent.com/24929507/38791967-0e01ed80-418e-11e8-99f0-433487a2b967.png)
 
 The following properties will override the default styling defined by the actual feature template symbology and apply to point, line and polygon layer types: 
@@ -132,7 +132,6 @@ To enable image capture you must enable attachments on the feature service.
 ***
 
 ## Template variables
-
 If you want to be able to automatically populate attribute with values from the device (e.g speed or time) you can utilise variables in your a templates. These special variables act as placeholders and are substituted with values captured from the device. Variables must be entered into the template value of the attribute you want to update: 
 
 ![image](https://user-images.githubusercontent.com/24929507/38786805-93897778-416d-11e8-8c4e-9444bdd61c77.png)
