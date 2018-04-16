@@ -158,13 +158,13 @@ If the device is unable to provide a value, then the attribute will be populated
 
 Ensure that you use the variables above to update numeric fields.
 
-**List of string variables**
+**List of string template variables**
 * ${username} - Currently signed in username
 * ${tag} - Currently tag value
 
 Ensure that you use the variables above to update text fields.
 
-**Special template values for date attribute fields**
+**List of date template variables**
 * 16-July-1969 - Start date & time of line/polygon capture ([Apollo 11 Launch](https://en.wikipedia.org/wiki/Apollo_11))
 * 20-July-1969 - Current position timestamp ([Apollo 11 Moon Landing](https://en.wikipedia.org/wiki/Moon_landing))
 * 24-July-1969 - End date &time of line/polygon capture ([Apollo 11 Landing](https://en.wikipedia.org/wiki/Apollo_11))
