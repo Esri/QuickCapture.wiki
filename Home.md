@@ -49,7 +49,7 @@ Tapping on a button will result in different behaviour depending on whether the 
 
 # Project Configuration
 
-The appearance and behaviour of QuickCapture buttons are determined by the configuration of a service's one or more feature templates. You can either create new feature templates (with defined symbology and default attributes) or modify existing. In order to create or modify a feature template you should use the Map Viewer application. To learn more about feature templates and how to update them, please see the following: ([About feature templates and how to update them](https://doc.arcgis.com/en/arcgis-online/manage-data/manage-feature-templates.htm)). 
+The appearance and behaviour of QuickCapture buttons are determined by the configuration of a service's one or more feature templates. You can either create new feature templates (with defined symbology and default attributes) or modify existing. In order to create or modify a feature template you should use the Map Viewer application:([About feature templates and how to update them](https://doc.arcgis.com/en/arcgis-online/manage-data/manage-feature-templates.htm)). 
 
 For more advanced configuration it is also possible to add utilise specific QuickCapture parameters and variables. These can be used to control things like button grouping, mutual exclusivity and positional/senor values coming from the device.
 
