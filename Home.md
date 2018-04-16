@@ -75,36 +75,43 @@ Picture markers symbols do not have have fill or outline properties. To colouriz
 
 ## Configuration parameters
 
-Beyond styling the individual buttons
+Beyond basic button styling, QuickCapture also supports custom parameters that can be used to change the behaviour of the app. These parameter numbers/strings can be written into the service item properties, template groups, or individual feature templates. 
 
-Optional configuration parameters are specified as comma separated **name=value** pairs following a pair of slashes (**//**).
+**It is important to note the following:**
+1. In all case configuration parameters must be entered as comma separated **name=value** pairs following a pair of slashes (**//**) 
+
+2. Color values must be specified as a [color name](https://www.w3schools.com/colors/colors_names.asp) or [#RRGGBB](https://en.wikipedia.org/wiki/Web_colors) value enclosed in double quotes (")
 
 e.g. 
 ```
 // option1="green", option2=true, option3=123
 ```
-These parameters may be applied at the layer/view, template group, or template level.
+Where you write the parameter will vary depending on the parameter in question and whether they need to be applied to the layer/view, template group, or template. 
+Please see the following sections for more information.
 
 ## Project configuration properties (Item level)
 
-Project configuration properties are specified in the feature service's (or view's) **Credits (Attribution)** property on the item information page:
+Project configuration properties are specified in the feature service's (or view's) **Credits (Attribution)** property on the item's information page:
 
 ![credits](https://user-images.githubusercontent.com/24929507/38716041-fed11e58-3f21-11e8-8e61-02a4237ae520.png)
 
-* Color values are specified as a [color name](https://www.w3schools.com/colors/colors_names.asp) or [#RRGGBB](https://en.wikipedia.org/wiki/Web_colors) value enclosed in double quotes (")
+The following for the parameters can be written into the item:
 
-**Button Gallery Available properties:**
-* columns=*&lt;numberOfColumns&gt;* (Default is 2)
-* columnSpacing=*&lt;numberOfLogicalPixels&gt;*
-* rowSpacing=*&lt;numberOfLogicalPixels&gt;*
-* backgroundColor="*&lt;color&gt;*"
-* showMap=true
+**Property List:**
+* columns=*&lt;numberOfColumns&gt;* (Defines the number of columns buttons are organised over - default is 2)
+* columnSpacing=*&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button columns in pixels)
+* rowSpacing=*&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button rows in pixels)
+* backgroundColor="*&lt;color&gt;*" (Defines the background color for the project)
+* showMap=true (Determines whether of not an overview map is displayed in the project - default is false)
+
 
 ## Button configuration properties (Template level)
 
-Button configuration properties are specified in each corresponding template's **description** property. Specified properties will override default values dderived from the corresponding template symbol. 
+Button configuration properties can be specified in each feature corresponding template's **description** property. 
 
-**Available properties:**
+The following properties will override the default styling defined by the actual feature template symbology and apply to point, line and polygon layer types: 
+
+**Property List:**
 * color="*&lt;color&gt;*"
 * outlineColor="*&lt;color&gt;*"
 * outlineWidth=&lt;widthInPoints&gt;
