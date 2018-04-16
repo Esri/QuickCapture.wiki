@@ -15,11 +15,13 @@ For your layer/view to be listed in the QuickCapture gallery after you login, yo
 Tip: Make sure you have a thumbnail configured for the feature service to make it look nicely in the gallery.
 
 The app will automatically configure itself  based on the feature service or view:
-* If there is more than one layer, a separate layer group will appear on the data capture page
-* Buttons are created for each feature template in the layer and they will be shown in the same order in which templates where organized.
-* If templates are grouped as types, then a group separator is automatically added for each feature type with more than one feature template.
+
+1. If templates are grouped as types, then a group separator is automatically added for each feature type with more than one feature template.
+2. Buttons are created for each feature template in the layer and they will be shown in the same order in which templates where organized.
+3. If there is more than one layer, a separate layer group will appear on the data capture page
 
 ![](https://esri.box.com/shared/static/r2rqvb77hpgg74x2bchf91f3s6z2p13d.png)
+Examples of 1,2,3 in order.
 
 # Capturing Features
 
@@ -39,15 +41,11 @@ The app will automatically configure itself  based on the feature service or vie
     * **Text only** - This style is used when a simple marker([esriSMS](https://developers.arcgis.com/web-map-specification/objects/esriSMS_symbol/)) is selected as the symbol *type*. 
         * The fill color, outline width and outline color are used to style the button.
         * The button's shape is based on the simple symbol's *style* (Point layers only) -
-            * Circle (**esriSMSCircle**) - Rounded sided buttons
-            * Square (**esriSMSSquare**) - Square cornered buttons
-            * Any other - Slightly rounded corners
-    * **Image and text** - This style is used if a picture marker ([esriPMS](https://developers.arcgis.com/web-map-specification/objects/esriPMS_symbol/)) is used for the symbol *type* (Point layers only). Picture markers symbols do not have have fill or outline properties. To colourize the button background or outline, use the button configuration properties listed below.
-
-<img src="https://user-images.githubusercontent.com/24929507/38716857-5465c572-3f26-11e8-988a-1ebd69449c33.png" height="50px" />
-<img src="https://user-images.githubusercontent.com/24929507/38716879-7832a7e0-3f26-11e8-8068-8e83e44b4555.png" height="50px" />
+            * Circle (**esriSMSCircle**) - Rounded sided buttons <img src="https://user-images.githubusercontent.com/24929507/38716857-5465c572-3f26-11e8-988a-1ebd69449c33.png" height="50px" />
+            * Square (**esriSMSSquare**) - Square cornered buttons <img src="https://user-images.githubusercontent.com/24929507/38716879-7832a7e0-3f26-11e8-8068-8e83e44b4555.png" height="50px" />
+            * Any other - Slightly rounded corners <img src="https://user-images.githubusercontent.com/24929507/38786119-40415684-4169-11e8-938d-dadc4cf6bc33.png" height="50px" />
+    * **Image and text** - This style is used if a picture marker ([esriPMS](https://developers.arcgis.com/web-map-specification/objects/esriPMS_symbol/)) is used for the symbol *type* (Point layers only). Picture markers symbols do not have have fill or outline properties. To colourize the button background or outline, use the button configuration properties listed below. 
 <img src="https://user-images.githubusercontent.com/24929507/38717181-8623819c-3f28-11e8-9f14-fae6efc7f772.png" height="80px" />
-
 
 # Configuration parameters
 
