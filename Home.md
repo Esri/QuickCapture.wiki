@@ -2,8 +2,12 @@
 
 This mobile app is designed to help rapid data capture. It allows you to capture the location of assets or incidents as described in a predefined list of GIS feature types. You can use this app for example to capture the location of assets along a road while travelling in the passenger seat. 
 
+***
+
 # Getting Started
- 
+
+## Configuring your feature service
+
 Start with a feature layer in your portal (Online or Enterprise) with at least one point, polyline or polygon layer in it. This is the layer on which the QuickCapture app will store your data. Multiple layers are also supported, they may be of the same or different geometry types.
 
 It is strongly recommended (but not mandatory) you create a hosted feature layer view so you can have more flexibility configuring symbology.  Configure editing templates:  Each editing template will be shown in QuickCapture as a new button.
@@ -12,18 +16,24 @@ For your layer/view to be listed in the QuickCapture gallery after you login, yo
 
 ![tag](https://user-images.githubusercontent.com/24929507/38716134-74655c10-3f22-11e8-9abf-6eb09251fc4a.png)
 
-Tip: Make sure you have a thumbnail configured for the feature service to make it look nicely in the gallery.
+**Tip:** Make sure you have a thumbnail configured for the feature service item. This will appear in the project view of the app.
 
-The app will automatically configure itself  based on the feature service or view:
+Once the service item is tagged with QuickCapture you can sign into the app and do a refresh of projects (pull/drag down in the project list). The service item should appear as a project in the table of contents:
+
+<img src="https://user-images.githubusercontent.com/24929507/38787322-a5407270-4170-11e8-96ac-54ccf684a452.png" height="500px" />
+
+After tapping on the project to download it to the device - the project will open automatically create groups and buttons based on the templates within feature service or view. A button is created created for each feature template in the layer. Please note the following:
 
 1. If templates are grouped as types, then a group separator is automatically added for each feature type with more than one feature template.
-2. Buttons are created for each feature template in the layer and they will be shown in the same order in which templates where organized.
-3. If there is more than one layer, a separate layer group will appear on the data capture page
+2. Templates will be shown in the same order in which templates are organized in the sertvice.
+3. If there is more than one layer, a separate layer group will appear on the data capture page.
 
 ![](https://esri.box.com/shared/static/r2rqvb77hpgg74x2bchf91f3s6z2p13d.png)
 Examples of 1,2,3 in order.
 
-# Capturing Features
+## Capturing Features
+
+Tapping on button results in different behaviour depending on whether the feature service layer is a point, line or polygon. Please note the following:
 
 * Line and polygon capture differs slightly from points, where points are captured when a respective point feature button is pressed, line and polygon capture is togged on/off.
 * Points may be captured at any time, even if there is line or polygon capture in progress.
@@ -31,21 +41,28 @@ Examples of 1,2,3 in order.
 * The red circle inside a line or polygon capture button blinks each time a point is captured for the respective feature.
 * Multiple line and polygons may be captured simultaneously.
 * The default behaviour is for line or polygon buttons within a group to operate mutually exclusively. That is when a new feature is started, the previous feature is automatically completed.
-* Mutual exclusivity within a group may be turned of on a per button basis using the **exclusive** property described below.
+* Mutual exclusivity within a group may be turned of on a per button basis using the **exclusive** and groups can be defined using **group** property. Both properties are described below.
+
+***
 
 # Button Styling
-
 * Styling for buttons comes from the [symbol](https://developers.arcgis.com/web-map-specification/objects/symbol/) associated with the feature template. You may use standard symbols or upload custom images
 * Button coloring is controlled by the colors for the [symbol](https://developers.arcgis.com/web-map-specification/objects/symbol/) (e.g fill color, outline etc).
 * There are two buttons styles -
     * **Text only** - This style is used when a simple marker([esriSMS](https://developers.arcgis.com/web-map-specification/objects/esriSMS_symbol/)) is selected as the symbol *type*. 
+![image](https://user-images.githubusercontent.com/24929507/38716956-0d1649ac-3f27-11e8-92d8-7d4db0b3fe67.png)
         * The fill color, outline width and outline color are used to style the button.
         * The button's shape is based on the simple symbol's *style* (Point layers only) -
             * Circle (**esriSMSCircle**) - Rounded sided buttons <img src="https://user-images.githubusercontent.com/24929507/38716857-5465c572-3f26-11e8-988a-1ebd69449c33.png" height="50px" />
             * Square (**esriSMSSquare**) - Square cornered buttons <img src="https://user-images.githubusercontent.com/24929507/38716879-7832a7e0-3f26-11e8-8068-8e83e44b4555.png" height="50px" />
             * Any other - Slightly rounded corners <img src="https://user-images.githubusercontent.com/24929507/38786119-40415684-4169-11e8-938d-dadc4cf6bc33.png" height="50px" />
+
+
+
     * **Image and text** - This style is used if a picture marker ([esriPMS](https://developers.arcgis.com/web-map-specification/objects/esriPMS_symbol/)) is used for the symbol *type* (Point layers only). <img src="https://user-images.githubusercontent.com/24929507/38717181-8623819c-3f28-11e8-9f14-fae6efc7f772.png" height="80px" />
 Picture markers symbols do not have have fill or outline properties. To colourize the button background or outline, use the button configuration properties listed below. 
+
+***
 
 # Configuration parameters
 
@@ -55,48 +72,50 @@ e.g.
 ```
 // option1="green", option2=true, option3=123
 ```
+These parameters may be applied at the layer/view, template group, or template level.
 
-## Project configuration properties
+## Project configuration properties (Item level)
 
 Project configuration properties are specified in the feature service's (or view's) **Credits (Attribution)** property on the item information page:
+
 ![credits](https://user-images.githubusercontent.com/24929507/38716041-fed11e58-3f21-11e8-8e61-02a4237ae520.png)
 
 * Color values are specified as a [color name](https://www.w3schools.com/colors/colors_names.asp) or [#RRGGBB](https://en.wikipedia.org/wiki/Web_colors) value enclosed in double quotes (")
 
-### Button Gallery Available properties -
-
+**Button Gallery Available properties:**
 * columns=*&lt;numberOfColumns&gt;* (Default is 2)
 * columnSpacing=*&lt;numberOfLogicalPixels&gt;*
 * rowSpacing=*&lt;numberOfLogicalPixels&gt;*
 * backgroundColor="*&lt;color&gt;*"
 * showMap=true
 
-## Button configuration properties
+## Button configuration properties (Template level)
 
-Button configuration properties are specified in each corresponding template's **description** property. Specified properties will override default values derived from the corresponding template symbol. 
+Button configuration properties are specified in each corresponding template's **description** property. Specified properties will override default values dderived from the corresponding template symbol. 
 
-### Available properties -
-
+**Available properties:**
 * color="*&lt;color&gt;*"
 * outlineColor="*&lt;color&gt;*"
 * outlineWidth=&lt;widthInPoints&gt;
 * textColor="*&lt;color&gt;*"
 
-Polyline and polygon specific properties -
-
+**Polyline and polygon specific properties:**
 * group="*&lt;group name&gt;*"   (Default group is determined by template type grouping)
 * exclusive=*&lt;boolean&gt;*  (Default is **true**)
 * distance=*&lt;meters&gt;*  (Default is 0m) - The minimum movement distance in meters from the last vertex captured 
 * interval=*&lt;seconds&gt;*  (Default is 0s) - The minimum time interval in seconds from the last vertex captured
 
-
+***
 
 # Template variables
 
-The following values can be specified in a template as placeholders which are substituted with actual respective values (if available, otherwise null) when a feature is created.
+If you want to be able to automatically populate attribute with values from the device (e.g speed or time), the following values can be specified in a template as placeholders which are substituted with actual respective values. To use this function a special template value must be entered into the template value of the attribute you want to update: 
 
-### Special template values for numeric attribute fields - Point Features Only
+![image](https://user-images.githubusercontent.com/24929507/38786805-93897778-416d-11e8-8c4e-9444bdd61c77.png)
 
+If the device is unable to provide a value then the attribute will be populated with a null value when a feature is created.
+
+**Special template values for numeric attribute fields (Point features)**
 * -99990010   - latitude (Decimal degrees)
 * -99990020   - longitude (Decimal degrees)
 * -99990030   - altitude (Meters)
@@ -113,21 +132,20 @@ The following values can be specified in a template as placeholders which are su
 * -99990080   - direction (Degrees)
 * -99990090   - magneticVariation (Degrees)
 
-### Special template values for string attribute fields
-
+**Special template values for string attribute fields**
 * ${username} - Currently signed in username
 * ${tag} - Currently tag value
 
-### Special template values for date attribute fields
-
+**Special template values for date attribute fields**
 * 16-July-1969 - Start date & time of line/polygon capture ([Apollo 11 Launch](https://en.wikipedia.org/wiki/Apollo_11))
 * 20-July-1969 - Current position timestamp ([Apollo 11 Moon Landing](https://en.wikipedia.org/wiki/Moon_landing))
 * 24-July-1969 - End date &time of line/polygon capture ([Apollo 11 Landing](https://en.wikipedia.org/wiki/Apollo_11))
 
-Ensure that you enter the date using the format of the date picker in the map viewer. e.g. 16/7/1969 or 7/16/1969, depending on your locale.
+For date variable ensure that you enter the date using the format of the date picker in the map viewer. e.g. 16/7/1969 or 7/16/1969, depending on your locale.
 
 If you use these tags in a non-date field, the variable will not be substituted and the template string will be printed instead.
- 
+
+*** 
 
 # Using the mobile app
 
@@ -149,6 +167,7 @@ If you use these tags in a non-date field, the variable will not be substituted 
 * Tap on the Info button in the project gallery to upload all features at once, delete locally stored data or delete project from device
 * Pull down the list to refresh projects from the server.
 
+***
 
 # Downloading the app
 
