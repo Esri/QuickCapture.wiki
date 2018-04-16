@@ -110,7 +110,7 @@ e.g.
 ```
 // option1="green", option2=true, option3=123
 ```
-Where you write the parameter will vary depending on the parameter in question and whether they need to be applied to the layer/view, template group, or template. 
+Where you write the parameter will vary depending on the parameter in question and whether it needs to be applied to the layer/view, template group, or template. 
 Please see the following sections for more information.
 
 ## Project configuration properties (Item level)
