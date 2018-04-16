@@ -52,6 +52,8 @@ Note that the default button behaviours and appearances can be customised using 
 * The Delete Last Point... deletes the last point captured
 * The mobile app beeps when you add or delete a point
 
+## Point, line and polygon behaviours
+
 Tapping on a button will result in different behaviour depending on whether the source layer is a point, line or polygon. Please note the following:
 
 * Line and polygon capture differs slightly from points, where points are captured when a respective point feature button is pressed, line and polygon capture is togged on/off.
