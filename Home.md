@@ -12,7 +12,7 @@ Start with a feature layer in your portal (Online or Enterprise) with at least o
 
 It is strongly recommended (but not mandatory) you create a hosted feature layer view so you can have more flexibility configuring symbology. When creating a view, ensure that you enable editing in the item settings.  
 
-Each editing template will be shown in QuickCapture as a new button.
+Each feature template in the feature service will be shown in QuickCapture as a new button.
 
 For your layer/view to be listed in the QuickCapture gallery after you login, you **must tag it with ```QuickCapture.```** To do this you need to navigate to the AGOL/Portal layer/view item and update the tag accordingly.
 
@@ -37,10 +37,7 @@ Note that the default button behaviours and appearances can be customised using 
 
 ## Downloading and accessing the app
 
-* App is available on iOS via TestFlight. Also available for testing on Android, Mac and Windows devices.
-
-* email QuickCapture@esri.com to be granted access to the app
-
+* App is available on iOS via TestFlight. Also available for testing on Android, Mac and Windows devices. Email QuickCapture@esri.com to be granted access to the app
 * The mobile app requires you to login. You can use the settings wheel button in the top-right corner of the OAuth dialog to define a connection to ArcGIS Enterprise. By default, the login dialog is hooked to Online
 * After you login, the project gallery will display feature layers tagged as ```QuickCapture``` that have been shared with your account.
 * It is assumed the logged-in user has read-write privileges on those feature layers
