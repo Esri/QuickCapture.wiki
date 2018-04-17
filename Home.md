@@ -6,6 +6,25 @@ This mobile app is designed to help rapid data capture. It allows you to capture
 
 # Getting Started
 
+## Downloading and accessing the app
+
+* App is available on iOS via TestFlight. Also available for testing on Android, Mac and Windows devices. Email QuickCapture@esri.com to be granted access to the app
+* The mobile app requires you to login. You can use the settings wheel button in the top-right corner of the OAuth dialog to define a connection to ArcGIS Enterprise. By default, the login dialog is hooked to Online
+* After you login, the project gallery will display feature layers tagged as ```QuickCapture``` that have been shared with your account.
+* It is assumed the logged-in user has read-write privileges on those feature layers
+
+## Capturing data
+
+* Tap on a button to add a point with the feature template associated with your button
+* New points are kept locally in the device.  The number of points captured is represented in the top-right corner.
+* Tap on the upload button (top-right corner) to upload to your service (only available if connected) 
+
+![](https://github.com/ArcGIS/QuickCapture/blob/master/Pages/images/upload-data.png)
+
+* Tap and hold over the coordinates at the bottom to open a small map centered at your location (works only while online)
+* The Delete Last Point... deletes the last point captured
+* The mobile app beeps when you add or delete a point
+
 ## Configuring your feature service
 
 The QuickCapture app makes use of the information contained within a feature service's editing templates (i.e. _feature templates_), with each feature template in the service being shown in QuickCapture as a new button. Template style and attribute properties determines how the button displays and behaves. For more information on feature templates see: ([About feature templates and how to update them](https://doc.arcgis.com/en/arcgis-online/manage-data/manage-feature-templates.htm)). 
@@ -36,24 +55,7 @@ _Examples of 1,2,3 in order._
 
 Note that the default button behaviours and appearances can be customised using parameters and variables. Please see the appropriate sections below.
 
-## Downloading and accessing the app
 
-* App is available on iOS via TestFlight. Also available for testing on Android, Mac and Windows devices. Email QuickCapture@esri.com to be granted access to the app
-* The mobile app requires you to login. You can use the settings wheel button in the top-right corner of the OAuth dialog to define a connection to ArcGIS Enterprise. By default, the login dialog is hooked to Online
-* After you login, the project gallery will display feature layers tagged as ```QuickCapture``` that have been shared with your account.
-* It is assumed the logged-in user has read-write privileges on those feature layers
-
-## Capturing data
-
-* Tap on a button to add a point with the feature template associated with your button
-* New points are kept locally in the device.  The number of points captured is represented in the top-right corner.
-* Tap on the upload button (top-right corner) to upload to your service (only available if connected) 
-
-![](https://github.com/ArcGIS/QuickCapture/blob/master/Pages/images/upload-data.png)
-
-* Tap and hold over the coordinates at the bottom to open a small map centered at your location (works only while online)
-* The Delete Last Point... deletes the last point captured
-* The mobile app beeps when you add or delete a point
 
 ## Point, line and polygon behaviour
 
