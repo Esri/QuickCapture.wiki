@@ -8,9 +8,7 @@ This mobile app is designed to help rapid data capture. It allows you to capture
 
 ## Configuring your feature service
 
-The QuickCapture app makes use of the information contained within a feature service's editing templates (i.e. _feature templates_), with each feature template in the service being shown in QuickCapture as a new button. Template style and attribute properties determines how the button displays and behaves. 
-
-For more information on feature templates see:([About feature templates and how to update them](https://doc.arcgis.com/en/arcgis-online/manage-data/manage-feature-templates.htm)). 
+The QuickCapture app makes use of the information contained within a feature service's editing templates (i.e. _feature templates_), with each feature template in the service being shown in QuickCapture as a new button. Template style and attribute properties determines how the button displays and behaves. For more information on feature templates see: ([About feature templates and how to update them](https://doc.arcgis.com/en/arcgis-online/manage-data/manage-feature-templates.htm)). 
 
 Start with a feature layer in your portal (Online or Enterprise) with at least one point, polyline or polygon layer in it. This is the layer on which the QuickCapture app will store your data. Multiple layers are also supported, they may be of the same or different geometry types.
 
