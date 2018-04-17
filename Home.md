@@ -151,7 +151,7 @@ The following properties will override the default styling defined by the actual
 * interval=*&lt;seconds&gt;*  (Default is 0s) (The minimum time interval in seconds from the last vertex, before are new feature can be captured)
 
 **Other parameters**
-* // captureImage=true (Adds image capture capability to the button. Default is false)
+* captureImage=true (Adds image capture capability to the button. Default is false)
 
 To enable image capture you must enable attachments on the feature service.
 
