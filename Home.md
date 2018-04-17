@@ -124,11 +124,11 @@ Project configuration properties are specified in the feature service's (or view
 The following for the parameters can be written into the item:
 
 **Project parameters:**
-* **columns**=*&lt;numberOfColumns&gt;* (Defines the number of columns buttons are organised over - default is 2)
-* **columnSpacing=***&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button columns in pixels)
-* **rowSpacing=***&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button rows in pixels)
-* **backgroundColor=**"*&lt;color&gt;*" (Defines the background color for the project)
-* **showMap=** true (Determines whether of not an overview map is displayed in the project - default is false)
+* columns=*&lt;numberOfColumns&gt;* (Defines the number of columns buttons are organised over - default is 2)
+* columnSpacing=*&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button columns in pixels)
+* rowSpacing=*&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button rows in pixels)
+* backgroundColor="*&lt;color&gt;*" (Defines the background color for the project)
+* showMap=true (Determines whether of not an overview map is displayed in the project - default is false)
 
 
 ## Button configuration parameters (Template level)
