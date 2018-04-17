@@ -115,7 +115,7 @@ e.g.
 Where you write the parameter will vary depending on the parameter in question and whether it needs to be applied to the layer/view, template group, or template. 
 Please see the following sections for more information.
 
-## Project configuration properties (Item level)
+## Project configuration parameters (Item level)
 
 Project configuration properties are specified in the feature service's (or view's) **Credits (Attribution)** property on the item's information page:
 
@@ -123,7 +123,7 @@ Project configuration properties are specified in the feature service's (or view
 
 The following for the parameters can be written into the item:
 
-**Project properties:**
+**Project parameters:**
 * **columns**=*&lt;numberOfColumns&gt;* (Defines the number of columns buttons are organised over - default is 2)
 * **columnSpacing=***&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button columns in pixels)
 * **rowSpacing=***&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button rows in pixels)
@@ -131,26 +131,26 @@ The following for the parameters can be written into the item:
 * **showMap=** true (Determines whether of not an overview map is displayed in the project - default is false)
 
 
-## Button configuration properties (Template level)
+## Button configuration parameters (Template level)
 Button configuration properties can be specified in each feature template's **description** property. 
 
 ![image](https://user-images.githubusercontent.com/24929507/38791967-0e01ed80-418e-11e8-99f0-433487a2b967.png)
 
 The following properties will override the default styling defined by the actual feature template symbology and apply to point, line and polygon layer types: 
 
-**General properties:**
+**General parameters:**
 * color="*&lt;color&gt;*" (Button color)
 * outlineColor="*&lt;color&gt;*" (Button outline color)
 * outlineWidth=&lt;widthInPoints&gt; (Button outline thickness)
 * textColor="*&lt;color&gt;*" (Button text color)
 
-**Polyline and polygon specific properties:**
+**Polyline and polygon specific parameters:**
 * group="*&lt;group name&gt;*"   (Default group is determined by template type grouping. Adding a common group property to a number templates will create a new group and override the default behaviour.)
 * exclusive=*&lt;boolean&gt;*  (Exclusive=true means that you can't collect multiple template in the same group, at the same time. Default is **true**)
 * distance=*&lt;meters&gt;*  (Default is 0m) (The minimum movement distance in meters from the last vertex captured, before a new feature can be captured) 
 * interval=*&lt;seconds&gt;*  (Default is 0s) (The minimum time interval in seconds from the last vertex, before are new feature can be captured)
 
-**Other properties**
+**Other parameters**
 * // captureImage=true (Adds image capture capability to the button. Default is false)
 
 To enable image capture you must enable attachments on the feature service.
