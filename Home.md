@@ -196,7 +196,7 @@ Ensure that you use the variables above to update text fields.
 
 Ensure that you use the variables above to update date fields.
 
-For date variable ensure that you enter the date using the format of the date picker in the map viewer. e.g. 16/7/1969 or 7/16/1969, depending on your locale.
+For date variable ensure that you enter the date using the format of the date picker in the map viewer. e.g. **7/16/1969** or **7/24/1969** 
 
 *** 
 
