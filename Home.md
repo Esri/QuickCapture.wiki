@@ -123,12 +123,12 @@ Project configuration properties are specified in the feature service's (or view
 
 The following for the parameters can be written into the item:
 
-**Property List:**
-* columns=*&lt;numberOfColumns&gt;* (Defines the number of columns buttons are organised over - default is 2)
-* columnSpacing=*&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button columns in pixels)
-* rowSpacing=*&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button rows in pixels)
-* backgroundColor="*&lt;color&gt;*" (Defines the background color for the project)
-* showMap=true (Determines whether of not an overview map is displayed in the project - default is false)
+**Project properties:**
+* **columns**=*&lt;numberOfColumns&gt;* (Defines the number of columns buttons are organised over - default is 2)
+* **columnSpacing=***&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button columns in pixels)
+* **rowSpacing=***&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button rows in pixels)
+* **backgroundColor=**"*&lt;color&gt;*" (Defines the background color for the project)
+* **showMap=** true (Determines whether of not an overview map is displayed in the project - default is false)
 
 
 ## Button configuration properties (Template level)
@@ -138,7 +138,7 @@ Button configuration properties can be specified in each feature template's **de
 
 The following properties will override the default styling defined by the actual feature template symbology and apply to point, line and polygon layer types: 
 
-**Property List:**
+**General properties:**
 * color="*&lt;color&gt;*" (Button color)
 * outlineColor="*&lt;color&gt;*" (Button outline color)
 * outlineWidth=&lt;widthInPoints&gt; (Button outline thickness)
