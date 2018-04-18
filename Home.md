@@ -153,7 +153,8 @@ The following properties will override the default styling defined by the actual
 **Other parameters**
 * captureImage=true (Adds image capture capability to the button. Default is false)
 
-To enable image capture you must enable attachments on the feature service.
+To enable image capture you must enable attachments on the feature service and once enabled you will see a camera icon the button:
+<img src="https://user-images.githubusercontent.com/24929507/38905329-5d4e659c-42f3-11e8-9e93-7fe735c18e8c.png" height="100px" />
 
 ***
 
