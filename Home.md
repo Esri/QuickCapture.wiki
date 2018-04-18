@@ -130,7 +130,7 @@ The following for the parameters can be written into the item:
 * backgroundColor="*&lt;color&gt;*" (Defines the background color for the project)
 * showMap=true (Determines whether of not an overview map is displayed in the project - default is false)
 
-<img src="https://user-images.githubusercontent.com/24929507/38905424-ffc8adb4-42f3-11e8-8030-5268c808f97e.png" height="250px" />
+<img src="https://user-images.githubusercontent.com/24929507/38905535-9986e2e0-42f4-11e8-8921-00489a321b61.png" height="200px" />
 
 ## Button configuration parameters (Template level)
 Button configuration properties can be specified in each feature template's **description** property. 
