@@ -3,8 +3,12 @@
 This mobile app is designed to help rapid data capture. It allows you to capture the location of assets or incidents as described in a predefined list of GIS feature types. You can use this app for example to capture the location of assets along a road while travelling in the passenger seat. 
 
 ***
-
 # Getting Started
+
+## Video Resources
+
+**Project setup workflow:**
+https://www.youtube.com/watch?v=yEHrZhbzGMA
 
 ## Downloading and accessing the app
 
@@ -42,7 +46,6 @@ For your layer/view to be listed in the QuickCapture gallery after you login, yo
 Once the service item is tagged with QuickCapture you can sign into the app and do a refresh of projects (pull/drag down in the project list). The service item should appear as a project in the table of contents:
 
 <img src="https://user-images.githubusercontent.com/24929507/38787322-a5407270-4170-11e8-96ac-54ccf684a452.png" height="500px" />
-
 
 After tapping on the project to download it to the device - the project will open up and automatically create groups and buttons based on the templates configured within the feature service or view. A button is created for each feature template in the layer and the following will occur:
 
