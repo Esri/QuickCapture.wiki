@@ -5,6 +5,8 @@ This mobile app is designed to help rapid data capture. It allows you to capture
 ***
 # Getting Started
 
+**Box link**: https://esri.app.box.com/file/279080912225
+
 ## Video Resources
 
 **Project setup workflow:**
