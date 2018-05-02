@@ -152,7 +152,7 @@ The following properties will override the default styling defined by the actual
 
 **Polyline and polygon specific parameters:**
 * group="*&lt;group name&gt;*"   (Default group is determined by template type grouping. Adding a common group property to a number templates will create a new group and override the default behaviour.)
-* exclusive=*&lt;boolean&gt;*  (Exclusive=true means that you can't collect multiple template in the same group, at the same time. Default is **true**)
+* exclusive=*&lt;boolean&gt;* (Default is **true**) Exclusive=true means that you can't collect multiple templates in the same group, at the same time. 
 * distance=*&lt;meters&gt;*  (Default is 0m) (The minimum movement distance in meters from the last vertex captured, before a new feature can be captured) 
 * interval=*&lt;seconds&gt;*  (Default is 0s) (The minimum time interval in seconds from the last vertex, before are new feature can be captured)
 
