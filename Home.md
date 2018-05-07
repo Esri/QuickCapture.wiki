@@ -197,13 +197,11 @@ Ensure that you use the variables above to update numeric fields.
 Ensure that you use the variables above to update text fields.
 
 **List of date template variables**
-* 16-July-1969 - Start date & time of line/polygon capture ([Apollo 11 Launch](https://en.wikipedia.org/wiki/Apollo_11))
-* 20-July-1969 - Current position timestamp ([Apollo 11 Moon Landing](https://en.wikipedia.org/wiki/Moon_landing))
-* 24-July-1969 - End date &time of line/polygon capture ([Apollo 11 Landing](https://en.wikipedia.org/wiki/Apollo_11))
+* 7/20/1969 - Current position timestamp ([Apollo 11 Moon Landing](https://en.wikipedia.org/wiki/Moon_landing))
+* 7/16/1969 - Start date & time of line/polygon capture ([Apollo 11 Launch](https://en.wikipedia.org/wiki/Apollo_11))
+* 7/24/1969 - End date &time of line/polygon capture ([Apollo 11 Landing](https://en.wikipedia.org/wiki/Apollo_11))
 
 Ensure that you use the variables above to update date fields.
-
-For date variable ensure that you enter the date using the format of the date picker in the map viewer. e.g. **7/16/1969** or **7/24/1969** 
 
 *** 
 
