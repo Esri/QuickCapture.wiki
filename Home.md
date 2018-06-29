@@ -1,6 +1,6 @@
 # About the QuickCapture app
 
-This mobile app is designed to help rapid data capture. It allows you to capture the location of assets or incidents as described in a predefined list of GIS feature types. You can use this app for example to capture the location of assets along a road while travelling in the passenger seat. 
+This mobile app is designed to help rapid data capture. It allows you to capture the location of assets or incidents as described in a predefined list of GIS feature types. You can use this app, for example, to capture the location of assets along a road while traveling in the passenger seat. 
 
 ***
 # Getting Started
@@ -33,11 +33,11 @@ https://www.youtube.com/watch?v=yEHrZhbzGMA
 
 ## Configuring your feature service
 
-The QuickCapture app makes use of the information contained within a feature service's editing templates (i.e. _feature templates_), with each feature template in the service being shown in QuickCapture as a new button. Template style and attribute properties determines how the button displays and behaves. For more information on feature templates see: ([About feature templates and how to update them](https://doc.arcgis.com/en/arcgis-online/manage-data/manage-feature-templates.htm)). 
+The QuickCapture app makes use of the information contained within a feature service's editing templates (i.e. _feature templates_), with each feature template in the service being shown in QuickCapture as a new button. Template style and attribute properties determine how the button displays and behaves. For more information on feature templates see: ([About feature templates and how to update them](https://doc.arcgis.com/en/arcgis-online/manage-data/manage-feature-templates.htm)). 
 
 Start with a feature layer in your portal (Online or Enterprise) with at least one point, polyline or polygon layer in it. This is the layer on which the QuickCapture app will store your data. Multiple layers are also supported, they may be of the same or different geometry types.
 
-It is strongly recommended (but not mandatory) you create a hosted feature layer view so you can have more flexibility configuring symbology. When creating a view, ensure that you enable editing in the item settings.  
+It is strongly recommended (but not mandatory) you create a hosted feature layer view so you can have more flexibility in configuring symbology. When creating a view, ensure that you enable editing in the item settings.  
 
 For your layer/view to be listed in the QuickCapture gallery after you login, you **must tag it with ```QuickCapture.```** To do this you need to navigate to the AGOL/Portal layer/view item and update the tag accordingly.
 
@@ -58,32 +58,32 @@ After tapping on the project to download it to the device - the project will ope
 ![](https://esri.box.com/shared/static/r2rqvb77hpgg74x2bchf91f3s6z2p13d.png)
 _Examples of 1,2,3 in order._
 
-Note that the default button behaviours and appearances can be customised using parameters and variables. Please see the appropriate sections below.
+Note that the default button behaviors and appearances can be customized using parameters and variables. Please see the appropriate sections below.
 
 
 
-## Point, line and polygon behaviour
+## Point, line and polygon behavior
 
-Tapping on a button will result in different behaviour depending on whether the source layer is a point, line or polygon. Please note the following:
+Tapping on a button will result in different behavior depending on whether the source layer is a point, line or polygon. Please note the following:
 
 * Line and polygon capture differs slightly from points, where points are captured when a respective point feature button is pressed, line and polygon capture is togged on/off.
 * Points may be captured at any time, even if there is line or polygon capture in progress.
 * When a line or polygon capture is in progress, the respective button flashes to indicate it is active. 
 * The red circle inside a line or polygon capture button blinks each time a point is captured for the respective feature.
 * Multiple line and polygons may be captured simultaneously.
-* The default behaviour is for line or polygon buttons within a group to operate mutually exclusively. That is when a new feature is started, the previous feature is automatically completed.
-* Mutual exclusivity within a group may be turned of on a per button basis using the **exclusive** and groups can be defined using **group** property. Both properties are described in the **Configuration parameters** section below.
+* The default behavior is for line or polygon buttons within a group to operate mutually exclusively. That is when a new feature is started, the previous feature is automatically completed.
+* Mutual exclusivity within a group may be turned off on a per button basis using the **exclusive** and groups can be defined using **group** property. Both properties are described in the **Configuration parameters** section below.
 
 ***
 
 # Project Configuration
 
-The appearance and behaviour of QuickCapture buttons are determined by the configuration of a service's one or more feature templates. You can either create new feature templates (with defined symbology and default attributes) or modify existing. In order to create or modify a feature template you should use the Map Viewer application: ([About feature templates and how to update them](https://doc.arcgis.com/en/arcgis-online/manage-data/manage-feature-templates.htm)). 
+The appearance and behavior of QuickCapture buttons are determined by the configuration of a service's one or more feature templates. You can either create new feature templates (with defined symbology and default attributes) or modify existing. In order to create or modify a feature template you should use the Map Viewer application: ([About feature templates and how to update them](https://doc.arcgis.com/en/arcgis-online/manage-data/manage-feature-templates.htm)). 
 
-For more advanced configuration it is also possible to utilise specific QuickCapture parameters and variables. These can be used to control things like button grouping, mutual exclusivity and positional/senor values coming from the device.
+For more advanced configuration it is also possible to utilize specific QuickCapture parameters and variables. These can be used to control things like button grouping, mutual exclusivity and positional/senor values coming from the device.
 
 ## Button Styling
-Button colors and shape are inherited from the symbology defined in the feature template. In order update a templates symbology, the template can be modified using the **Map Viewer** application and saved.
+Button colors and shape are inherited from the symbology defined in the feature template. In order to update a templates symbology, the template can be modified using the **Map Viewer** application and saved.
 
 When re-styling buttons you need to be aware of the following:
 * Styling for buttons comes from the [symbol](https://developers.arcgis.com/web-map-specification/objects/symbol/) associated with the feature template. You may use standard symbols or upload custom images
@@ -106,7 +106,7 @@ height="50px" />
 
 ## Configuration parameters
 
-Beyond basic button styling, QuickCapture also supports custom parameters that can be used to change the behaviour of the app. These parameter numbers/strings can be written into the service item properties, template groups, or individual feature templates. 
+Beyond basic button styling, QuickCapture also supports custom parameters that can be used to change the behavior of the app. These parameter numbers/strings can be written into the service item properties, template groups, or individual feature templates. 
 
 **It is important to note the following:**
 1. In all case configuration parameters must be entered as comma separated **name=value** pairs following a pair of slashes (**//**) 
@@ -134,6 +134,14 @@ The following for the parameters can be written into the item:
 * rowSpacing=*&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button rows in pixels)
 * backgroundColor="*&lt;color&gt;*" (Defines the background color for the project)
 * showMap=true (Determines whether of not an overview map is displayed in the project - default is false)
+* coordinateFormat="<format>" (Default is DDM (degrees decimal minutes), other options:
+
+           * DD (decimal degrees)
+           * DMS (degrees minutes seconds)
+           * DDM (degrees decimal minutes)
+           * UTM
+           * USNG
+           * MGRS
 
 <img src="https://user-images.githubusercontent.com/24929507/38905535-9986e2e0-42f4-11e8-8921-00489a321b61.png" height="200px" />
 
@@ -151,7 +159,7 @@ The following properties will override the default styling defined by the actual
 * textColor="*&lt;color&gt;*" (Button text color)
 
 **Polyline and polygon specific parameters:**
-* group="*&lt;group name&gt;*"   (Default group is determined by template type grouping. Adding a common group property to a number templates will create a new group and override the default behaviour.)
+* group="*&lt;group name&gt;*"   (Default group is determined by template type grouping. Adding a common group property to a number templates will create a new group and override the default behavior.)
 * exclusive=*&lt;boolean&gt;* (Default is **true**) Exclusive=true means that you can't collect multiple templates in the same group, at the same time. 
 * distance=*&lt;meters&gt;*  (Default is 0m) (The minimum movement distance in meters from the last vertex captured, before a new feature can be captured) 
 * interval=*&lt;seconds&gt;*  (Default is 0s) (The minimum time interval in seconds from the last vertex, before are new feature can be captured)
@@ -165,7 +173,7 @@ To enable image capture you must enable attachments on the feature service and o
 ***
 
 ## Template variables
-If you want to be able to automatically populate attribute with values from the device (e.g speed or time) you can utilise variables in your a templates. These special variables act as placeholders and are substituted with values captured from the device. Variables must be entered into the template value of the attribute you want to update: 
+If you want to be able to automatically populate attribute with values from the device (e.g speed or time) you can utilize variables in your templates. These special variables act as placeholders and are substituted with values captured from the device. Variables must be entered into the template value of the attribute you want to update: 
 
 ![image](https://user-images.githubusercontent.com/24929507/38786805-93897778-416d-11e8-8c4e-9444bdd61c77.png)
 
@@ -208,7 +216,7 @@ Ensure that you use the variables above to update date fields.
 # Other options
 ## Managing projects
 
-* Tap on the Info button in the project gallery to upload all features at once, delete locally stored data or delete project from device
+* Tap on the Info button in the project gallery to upload all features at once, delete locally stored data or delete the project from device
 * Pull down the list to refresh projects from the server.
 
 ## Configuring capture feedback
@@ -231,7 +239,7 @@ You can choose from the following options on feature collection:
 <img src="https://user-images.githubusercontent.com/24929507/38905041-5e9f6542-42f1-11e8-9cd2-823d11521368.png" height="250px" />
 
 # Using QuickCapture with ArcGIS Enterprise
-Quick capture requires ArcGIS Enterprise 10.5 or later - earlier version of Portal for ArcGIS or ArcGIS Server are not supported.
+Quick capture requires ArcGIS Enterprise 10.5 or later - earlier versions of Portal for ArcGIS or ArcGIS Server are not supported.
 
 ## How to add QuickCapture as a registered application to Portal for ArcGIS
 QuickCapture does not have a pre-registered App ID in Portal for ArcGIS. Use the following steps to add QuickCapture's App ID to your own Portal. 
