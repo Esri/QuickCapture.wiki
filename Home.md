@@ -134,7 +134,7 @@ The following for the parameters can be written into the item:
 * rowSpacing=*&lt;numberOfLogicalPixels&gt;* (Defines the spacing between button rows in pixels)
 * backgroundColor="*&lt;color&gt;*" (Defines the background color for the project)
 * showMap=true (Determines whether of not an overview map is displayed in the project - default is false)
-* coordinateFormat="*&lt;format&gt;*" (Default is DDM (degrees decimal minutes), other options:
+* coordinateFormat="*&lt;format&gt;*" (This is for display - Default is DDM (degrees decimal minutes), other options are below)
 
            * DD (decimal degrees)
            * DMS (degrees minutes seconds)
