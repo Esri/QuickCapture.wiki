@@ -3,21 +3,12 @@
 This mobile app is designed to help rapid data capture. It allows you to capture the location of assets or incidents as described in a predefined list of GIS feature types. You can use this app, for example, to capture the location of assets along a road while traveling in the passenger seat. 
 
 ***
-# Getting Started
-
-**Box link**: https://esri.app.box.com/file/279080912225
 
 ## Video Resources
 
 **Project setup workflow:**
 https://www.youtube.com/watch?v=yEHrZhbzGMA
 
-## Downloading and accessing the app
-
-* App is available on iOS via TestFlight. Also available for testing on Android, Mac and Windows devices. Email QuickCapture@esri.com to be granted access to the app
-* The mobile app requires you to login. You can use the settings wheel button in the top-right corner of the OAuth dialog to define a connection to ArcGIS Enterprise. By default, the login dialog is hooked to Online
-* After you login, the project gallery will display feature layers tagged as ```QuickCapture``` that have been shared with your account.
-* It is assumed the logged-in user has read-write privileges on those feature layers
 
 ## Capturing data
 
