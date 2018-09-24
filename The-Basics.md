@@ -1,14 +1,16 @@
+About the QuickCapture app
+
 This mobile app is designed to help rapid data capture. It allows you to capture the location of assets or incidents as described in a predefined list of GIS feature types. You can use this app, for example, to capture the location of assets along a road while traveling in the passenger seat. 
 
 ***
 
-## Video Resources
+### Video resources
 
 **Project setup workflow:**
 https://www.youtube.com/watch?v=yEHrZhbzGMA
 
 
-## Capturing data
+### Capturing data
 
 * Tap on a button to add a point with the feature template associated with your button
 * New points are kept locally in the device.  The number of points captured is represented in the top-right corner.
