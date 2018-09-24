@@ -1,9 +1,9 @@
-## Managing projects
+### Managing projects
 
 * Tap on the Info button in the project gallery to upload all features at once, delete locally stored data or delete the project from device
 * Pull down the list to refresh projects from the server.
 
-## Configuring capture feedback
+### Configuring capture feedback
 
 Clicking on the settings icon will launch the capture feedback configuration page.
 
