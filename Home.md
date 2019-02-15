@@ -1,8 +1,9 @@
 # Background
-QuickCapture is a field data capture app that lets you capture data fast! 
+QuickCapture is an Esri Labs field data capture app that lets you capture data fast! 
 With the push of a button, you can capture both the location and attributes of assets or incidents as you travel. The app is highly configurable, giving full control over the arrangement of buttons, what they look like, the information they collect, and it allows you to capture both photos and sensor information coming from the device.
 
 Note that QuickCapture is an app for capturing data so it requires an Editor or above User Type user account for use.
+As an Esri Labs project, Esri does NOT provide technical support through standard channels (Esri Technical Support). However, you can directly connect  with the team through this Github repo and email us directly to QuickCapture@esri.com
 
 # App Download Links
 ## Android:
