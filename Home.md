@@ -1,3 +1,10 @@
+# ATTENTION:
+
+QuickCapture Esri Labs is graduating into a fully supported ArcGIS product. If you are new to ArcGIS QuickCapture and are looking for information into how to configure the app, we strongly recommend you start with the official ArcGIS QuickCapture app in our Esri Early Adopter Program at: https://earlyadopter.esri.com/key/ArcGISQuickCapture
+
+If you are already using ArcGIS QuickCapture Esri Labs, you will also find detailed information in the Early Adopter Site about how to migrate your existing projects from ArcGIS QuickCapture Esri Labs to  ArcGIS QuickCapture.
+
+
 # Background
 QuickCapture is an Esri Labs field data capture app that lets you capture data fast! 
 With the push of a button, you can capture both the location and attributes of assets or incidents as you travel. The app is highly configurable, giving full control over the arrangement of buttons, what they look like, the information they collect, and it allows you to capture both photos and sensor information coming from the device.
